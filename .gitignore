@@ -8,3 +8,6 @@ playwright-report/
 # Rascunhos de posts do LinkedIn (não versionar)
 linkedin/
 docs/post-linkedin.md
+
+# Documentos extras: nunca versionar
+docs/
